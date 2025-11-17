@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Gabriel Cavalcante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="index.html#projetos">Projetos</a></li>
+                <li><a href="curriculo.html" class="btn-curriculo">Currículo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="pagina-projeto">
+        <div class="projeto-header">
+            <div class="container">
+                <h1>Currículo</h1>
+                <p>Gabriel Cavalcante Pinheiro Costa</p>
+            </div>
+        </div>
+
+        <div class="container projeto-content">
+            <a href="index.html" class="btn-voltar">← Voltar ao Início</a>
+            
+            <!-- Botão de Download do PDF -->
+            <div style="text-align: center; margin: 2rem 0;">
+                <button onclick="baixarCurriculo()" class="btn-primary">
+                    📄 Baixar Currículo em PDF
+                </button>
+            </div>
+            
+            <div class="curriculo">
+                <div class="curriculo-header">
+                    <h2>Gabriel Cavalcante Pinheiro Costa</h2>
+                    <p>Estudante de Ensino Médio Integrado com Técnico em Informática</p>
+                </div>
+
+                <div class="curriculo-section">
+                    <h3>Formação Acadêmica</h3>
+                    <div class="curriculo-item">
+                        <h4>Ensino Médio Integrado com Técnico em Informática</h4>
+                        <p>Senac Nações Unidas - Em andamento</p>
+                    </div>
+                </div>
+
+                <div class="curriculo-section">
+                    <h3>Habilidades Técnicas</h3>
+                    <div class="habilidades">
+                        <div class="habilidade">HTML5 & CSS3</div>
+                        <div class="habilidade">JavaScript</div>
+                        <div class="habilidade">Python</div>
+                        <div class="habilidade">Git & GitHub</div>
+                        <div class="habilidade">Banco de Dados</div>
+                        <div class="habilidade">Montagem e Manutenção de Computadores</div>
+                    </div>
+                </div>
+
+                <div class="curriculo-section">
+                    <h3>Projetos Desenvolvidos</h3>
+                    <ul>
+                        <li>Portfólio Digital com HTML, CSS e JavaScript</li>
+                        <li>Sistema de modelagem de dados para E-commerce</li>
+                        <li>Pesquisa sobre estratégias de comunicação da Ford</li>
+                        <li>Estudo sobre infecções neurológicas e tratamentos</li>
+                        <li>Análise histórica sobre Harvey Milk e direitos humanos</li>
+                    </ul>
+                </div>
+
+                <div class="curriculo-section">
+                    <h3>Interesses</h3>
+                    <p>Tecnologia, Inovação, Desenvolvimento de Software, Inteligência Artificial, Sustentabilidade Tecnológica</p>
+                </div>
+
+                <div class="curriculo-section">
+                    <h3>Contato</h3>
+                    <p>Email: galleupcost@gmail.com</p>
+                    <p>Telefone: (11) 98788-6003</p>
+                    <p>Endereço: Avenida Jacobus Baldi, 548 - Jardim Iracema - São Paulo/SP</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Gabriel Cavalcante Pinheiro Costa. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function baixarCurriculo() {
+            // Cria um link temporário para download
+            const link = document.createElement('a');
+            link.href = 'Documentos/Curriculo Gabriel Cavalcante.pdf';
+            link.download = 'Curriculo_Gabriel_Cavalcante.pdf';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+
+    <style>
+        .curriculo {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .curriculo-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #3498db;
+        }
+
+        .curriculo-header h2 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .curriculo-section {
+            margin-bottom: 2rem;
+        }
+
+        .curriculo-section h3 {
+            color: #3498db;
+            margin-bottom: 1rem;
+            border-left: 4px solid #3498db;
+            padding-left: 1rem;
+        }
+
+        .curriculo-item {
+            margin-bottom: 1rem;
+        }
+
+        .curriculo-item h4 {
+            color: #2c3e50;
+            margin-bottom: 0.25rem;
+        }
+
+        .habilidades {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .habilidade {
+            background: #ecf0f1;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #2c3e50;
+        }
+
+        .curriculo-section ul {
+            list-style-type: none;
+            padding-left: 1rem;
+        }
+
+        .curriculo-section ul li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .curriculo-section ul li:before {
+            content: "▸";
+            color: #3498db;
+            position: absolute;
+            left: 0;
+        }
+    </style>
+</body>
+</html>

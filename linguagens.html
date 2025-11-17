@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguagens - Gabriel Cavalcante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="index.html#projetos">Projetos</a></li>
+                <li><a href="curriculo.html" class="btn-curriculo">Currículo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="pagina-projeto">
+        <div class="projeto-header">
+            <div class="container">
+                <h1>Linguagens</h1>
+                <p>Pesquisa e Bibliografia - Ford Motor Company</p>
+            </div>
+        </div>
+
+        <div class="container projeto-content">
+            <a href="index.html#projetos" class="btn-voltar">← Voltar aos Projetos</a>
+            
+            <div class="projeto-detalhes">
+                <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Linguagens" style="width: 100%; height: 400px; object-fit: cover; border-radius: 10px; margin-bottom: 2rem;">
+                
+                <h2>Pesquisa sobre a Ford Motor Company</h2>
+                
+                <div class="projeto-texto">
+                    <p>A Ford Motor Company é uma montadora de automóveis que atua em diversos segmentos, como picapes, vans, caminhões e veículos comerciais elétricos, criada em 1903 por Henry Ford.</p>
+                    
+                    <p>A marca se comunica com tons de exclusividade e esportividade, alcançando públicos do agronegócio, urbano e fãs de velocidade. Suas campanhas utilizam influenciadores, eventos e redes sociais.</p>
+                    
+                    <p>A Ford se destaca pela inovação tecnológica, sustentabilidade e engajamento com o público. Ela utiliza materiais recicláveis, como garrafas PET e plásticos retirados do oceano, e desenvolve tecnologias de veículos elétricos como o Mustang Mach-E.</p>
+                    
+                    <!-- Botão de Download para Linguagens -->
+                    <div style="text-align: center; margin: 2rem 0;">
+                        <button onclick="baixarDocumentoLinguagens()" class="btn-primary">
+                            📝 Baixar Pesquisa sobre Ford
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Gabriel Cavalcante Pinheiro Costa. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function baixarDocumentoLinguagens() {
+            const link = document.createElement('a');
+            link.href = 'Documentos/Pesquisa e bibliografia Ford Linguagens.docx';
+            link.download = 'Pesquisa_Ford_Linguagens_Gabriel_Cavalcante.docx';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+</body>
+</html>

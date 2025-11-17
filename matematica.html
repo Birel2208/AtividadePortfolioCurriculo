@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática - Gabriel Cavalcante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="index.html#projetos">Projetos</a></li>
+                <li><a href="curriculo.html" class="btn-curriculo">Currículo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="pagina-projeto">
+        <div class="projeto-header">
+            <div class="container">
+                <h1>Matemática</h1>
+                <p>Projetos e Estudos Matemáticos</p>
+            </div>
+        </div>
+
+        <div class="container projeto-content">
+            <a href="index.html#projetos" class="btn-voltar">← Voltar aos Projetos</a>
+            
+            <div class="projeto-detalhes">
+                <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Matemática" style="width: 100%; height: 400px; object-fit: cover; border-radius: 10px; margin-bottom: 2rem;">
+                
+                <h2>Projetos em Desenvolvimento</h2>
+                
+                <div class="projeto-texto">
+                    <p>Esta atividade aborda conteúdos fundamentais de Estatística, com foco no cálculo e interpretação de média aritmética, mediana e moda em diferentes conjuntos numéricos.</p>
+                    
+                    <p>Ao longo dos exercícios, foram apresentados diversos tipos de sequências — simples, com repetições, ímpares, pares e organizadas em contextos reais — permitindo praticar:</p>
+                    
+                    <p>Ordenação de dados;
+
+                    <p>Identificação da moda em sequências com um ou mais valores repetidos;
+
+                    <p>Cálculo da mediana para conjuntos com quantidade par e ímpar de elementos;
+
+                    <p>Cálculo da média aritmética simples;
+
+                    <p>Resolução de problemas envolvendo média desconhecida, determinando valores faltantes;
+
+                    <p>Análise de situações reais, como distribuição de salários e interpretação de dados obtidos por resultados de um dado.
+                    
+                    <!-- Botão de Download para Matemática -->
+                    <div style="text-align: center; margin: 2rem 0;">
+                        <button onclick="baixarDocumentoMatematica()" class="btn-primary">
+                            📊 Baixar Atividade de Matemática
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Gabriel Cavalcante Pinheiro Costa. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function baixarDocumentoMatematica() {
+            const link = document.createElement('a');
+            link.href = 'Documentos/Atvd matemática_250513_204924.docx';
+            link.download = 'Atividade_Matematica_Gabriel_Cavalcante.docx';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+</body>
+</html>
